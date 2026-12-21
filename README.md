@@ -24,12 +24,11 @@ Focused on defensive security, with foundations in networking, security framewor
 
 ## Projects
 
-**AI Appointment Chatbot for a Hair Salon** · *In progress*
-Building a chatbot with the help of AI to manage the salon's appointments, so the owner can simply look up the schedule instead of writing everything down by hand.
+**[AI Appointment Assistant for a Hair Salon](https://github.com/JohnDehiby25/turnos-ia)** · *In progress*
+Building an AI chatbot with a web panel to manage a salon's appointments, so the owner can look up the schedule instead of writing everything down by hand.
 
-**Brute Force Attack Simulation** · *In progress*
-Simulating a brute force attack on a virtual machine to analyze the logs and track successful and failed access attempts, including denied permissions.
-
+**[Wazuh Home Lab: Brute Force Detection](https://github.com/JohnDehiby25/wazuhlab)** · *In progress*
+Setting up a Wazuh lab on a virtual machine to simulate a brute force attack and analyze failed logins, successful access and denied permissions in the logs.
 ## Currently Learning
 
 - SOC fundamentals and incident response
